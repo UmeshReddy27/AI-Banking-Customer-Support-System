@@ -194,8 +194,9 @@ p5/
 ### 1. Clone the Repository
 
 ```bash
-git clone <(https://github.com/UmeshReddy27/AI-Banking-Customer-Support-System)>
-cd p5
+git clone https://github.com/UmeshReddy27/AI-Banking-Customer-Support-System.git
+
+cd AI-Banking-Customer-Support-System
 ```
 
 ### 2. Create a Virtual Environment
