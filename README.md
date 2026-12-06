@@ -194,7 +194,7 @@ p5/
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone <[your-repository-url](https://github.com/UmeshReddy27/AI-Banking-Customer-Support-System)>
 cd p5
 ```
 
